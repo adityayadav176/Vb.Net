@@ -15,7 +15,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("VBPractice"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5cc1cf7d6d970666688c8e30cc32f813158fbf28"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52ae94aecadd1387a365ab28cb4f7ebed3399b0e"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("VBPractice"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("VBPractice"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")> 

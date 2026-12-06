@@ -1,14 +1,24 @@
 Module Program
     Sub Main()
-        dim number as integer = 0
-        if number > 0 then 
-            if number mod 2 =  0 then
-                console.writeline("Number is positive and even")
-            else 
-                console.writeline("Number is positive and odd")
-            end if
-        else
-            console.writeline("number is negative or zero")
-    end if
+        console.Writeline("Enter a day number")
+        dim day as integer = integer.parse(console.readline())
+        select case day
+        case 1
+            console.Writeline("Monday")
+        case 2
+            console.Writeline("tuesday")
+        case 3
+            console.Writeline("wednesday")
+        case 4
+            console.Writeline("thursday")
+        case 5
+            console.Writeline("friday")
+        case 6
+            console.Writeline("saturday")
+        case 7
+            console.Writeline("sunday")
+        case else
+            console.Writeline("Invalid day")
+        end select
     End Sub
 End Module
