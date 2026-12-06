@@ -1,9 +1,8 @@
-Module Program
-    Sub Main()
-        dim digit as integer = integer.parse(console.readline())
-
-        for i as integer = 1 to 10
-            console.writeLine(i * digit)
-        next
-    End Sub
-End Module
+    Module Program
+        Sub Main()
+            dim digits() as integer = {10, 20, 30, 40, 50}
+            for each digit as string in digits
+                console.WriteLine(digit)
+            next
+        End Sub
+    End Module
