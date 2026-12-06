@@ -1,0 +1,16 @@
+C:\Users\hyd\Desktop\vbNet\VBPractice\bin\Debug\net11.0\VBPractice.exe
+C:\Users\hyd\Desktop\vbNet\VBPractice\bin\Debug\net11.0\VBPractice.deps.json
+C:\Users\hyd\Desktop\vbNet\VBPractice\bin\Debug\net11.0\VBPractice.runtimeconfig.json
+C:\Users\hyd\Desktop\vbNet\VBPractice\bin\Debug\net11.0\VBPractice.runtimeconfig.dev.json
+C:\Users\hyd\Desktop\vbNet\VBPractice\bin\Debug\net11.0\VBPractice.dll
+C:\Users\hyd\Desktop\vbNet\VBPractice\bin\Debug\net11.0\VBPractice.pdb
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.AssemblyInfoInputs.cache
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.AssemblyInfo.vb
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.vbproj.CoreCompileInputs.cache
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.dll
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\refint\VBPractice.dll
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.pdb
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.genruntimeconfig.cache
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\ref\VBPractice.dll
+C:\Users\hyd\Desktop\vbNet\VBPractice\obj\Debug\net11.0\VBPractice.vbproj.Up2Date

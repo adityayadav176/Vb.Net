@@ -1,0 +1,4 @@
+C:\Users\hyd\Desktop\vbNet\obj\Debug\net11.0\vbNet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hyd\Desktop\vbNet\obj\Debug\net11.0\vbNet.AssemblyInfoInputs.cache
+C:\Users\hyd\Desktop\vbNet\obj\Debug\net11.0\vbNet.AssemblyInfo.vb
+C:\Users\hyd\Desktop\vbNet\obj\Debug\net11.0\vbNet.vbproj.CoreCompileInputs.cache
