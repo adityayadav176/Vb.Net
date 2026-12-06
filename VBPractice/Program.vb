@@ -1,9 +1,11 @@
-    Module Program
-        sub Multiply(a as integer, b as integer)
-            dim mul as double = a * b
-            console.writeLine(mul)
-        end sub
-        Sub Main()
-           Multiply(10, 5)
-        End Sub
-    End Module
+Module Program
+    Sub Main()
+
+        Dim name As String = Console.readline()
+
+        Console.WriteLine(name.ToUpper())
+        Console.WriteLine(name.ToLower())
+        Console.WriteLine(name.Length)
+
+    End Sub
+End Module
