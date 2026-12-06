@@ -1,11 +1,9 @@
     Module Program
+        sub Multiply(a as integer, b as integer)
+            dim mul as double = a * b
+            console.writeLine(mul)
+        end sub
         Sub Main()
-            dim digits() as integer = {10, 20, 30, 40, 50}
-            dim sum as integer = 0
-            for i as integer = 0 to digits.length - 1
-                sum += digits(i)
-                console.WriteLine(digits(i))
-            next
-            console.WriteLine(sum)
+           Multiply(10, 5)
         End Sub
     End Module
