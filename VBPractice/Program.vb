@@ -110,11 +110,23 @@
         end function
     end class
 
-    Module Program
-        Sub Main()
-          dim c1 as new Calculator
-          console.WriteLine(c1.Add(10, 20))
-          console.WriteLine(c1.Add(20, 20, 20))
-          console.WriteLine(c1.Add(7.5, 8))
-        End Sub
-    End Module
+Public MustInherit Class Shape
+    Public MustOverride Function Area() As Integer
+End Class
+
+Public Class Rectangle
+    Inherits Shape
+
+    Public Overrides Function Area() As Integer
+        Dim l As Integer = 10
+        Dim w As Integer = 5
+        Return l * w
+    End Function
+End Class
+
+Module Program
+    Sub Main()
+        Dim r1 As New Rectangle()
+        Console.WriteLine("Area: " & r1.Area())
+    End Sub
+End Module
