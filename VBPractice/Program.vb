@@ -23,30 +23,60 @@
 
     end class
 
-public class Student
-    private _marks as integer
-    public Property Marks as integer
-    Get 
-        return _marks
-    end Get
-    set(value as integer)
-        if value >= 0 and value <= 100
-        _marks = value
-    end if
-    end set
-    end Property
-    public sub DisplayMarks()
-    console.WriteLine("Marks: "&Marks)
+' public class Student
+'     private _marks as integer
+'     public Property Marks as integer
+'     Get 
+'         return _marks
+'     end Get
+'     set(value as integer)
+'         if value >= 0 and value <= 100
+'         _marks = value
+'     end if
+'     end set
+'     end Property
+'     public sub DisplayMarks()
+'     console.WriteLine("Marks: "&Marks)
+'     end sub
+' end class
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+public class Person
+    public name as string
+    public sub DisplayName()
+    console.WriteLine("Name: "&name)
     end sub
 end class
 
+    public class Student
+    Inherits Person
+    public rollNo as integer
+    public sub DisplayDetails()
+    console.WriteLine("RollNo: "&rollNo)
+    end sub
+    public sub new(r as integer, n as string)
+    rollNo = r
+    name = n
+    end sub
+    end class
+
 Module Program
     Sub Main()
-        dim b1 as new BankAccount(5000) 
-            b1.Deposit(2000)
-        b1.DisplayBalance()
-        dim s1 as new Student()
-        s1.Marks = 85
-        s1.DisplayMarks()
+        dim s1 as new Student(101, "Aditya")
+        s1.DisplayName()
+        s1.DisplayDetails()
     End Sub
 End Module
