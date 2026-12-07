@@ -1,28 +1,32 @@
-    Public class Product
-        dim name as string
-        dim price as integer
-        
-        public Sub new(n as string)
-        name = n
-        end sub
-        public Sub new(n as string, p as integer)
-        price = p
-        name = n
-        end sub
+    public class BankAccount
+    private _balance as integer
+    public Property Balance as integer
+    Get
+        return _balance
+    end Get
+    set(value as integer) 
+        _balance = value
+    end set
+    end Property
 
-        public Sub DisplayDetails() 
-        console.Writeline("name: "& name)
-        console.Writeline("Price: "& price)
-        end Sub
+    public sub Deposit(amount as integer) 
+        _balance += amount
+    end sub
+
+    public sub new(amount as integer)
+        _balance = amount
+    end sub
+
+    public sub DisplayBalance()
+    console.WriteLine(Balance)
+    end sub
+
     end class
 
 Module Program
     Sub Main()
-
-        dim p1 as new Product("Laptop")
-        p1.DisplayDetails()
-        dim p2 as new Product("Mobile", 25000)
-        p2.DisplayDetails()
-
+        dim b1 as new BankAccount(5000) 
+            b1.Deposit(2000)
+        b1.DisplayBalance()
     End Sub
 End Module
