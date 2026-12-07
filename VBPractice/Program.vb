@@ -1,26 +1,28 @@
-Public Class Student
-
-    Public name As String
-    Public age As Integer
-
-    Public Sub New(n As String, a As Integer)
+    Public class Product
+        dim name as string
+        dim price as integer
+        
+        public Sub new(n as string)
         name = n
-        age = a
-    End Sub
+        end sub
+        public Sub new(n as string, p as integer)
+        price = p
+        name = n
+        end sub
 
-    Public Sub DisplayDetails()
-        Console.WriteLine("Name: " & name)
-        Console.WriteLine("Age: " & age)
-    End Sub
-
-End Class
+        public Sub DisplayDetails() 
+        console.Writeline("name: "& name)
+        console.Writeline("Price: "& price)
+        end Sub
+    end class
 
 Module Program
     Sub Main()
 
-        Dim s1 As New Student("Aditya", 20)
-
-        s1.DisplayDetails()
+        dim p1 as new Product("Laptop")
+        p1.DisplayDetails()
+        dim p2 as new Product("Mobile", 25000)
+        p2.DisplayDetails()
 
     End Sub
 End Module
