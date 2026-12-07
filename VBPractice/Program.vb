@@ -10,11 +10,11 @@
     end Property
 
     public sub Deposit(amount as integer) 
-        _balance += amount
+        Balance += amount
     end sub
 
     public sub new(amount as integer)
-        _balance = amount
+        Balance = amount
     end sub
 
     public sub DisplayBalance()
