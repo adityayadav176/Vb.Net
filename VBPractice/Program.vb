@@ -1,19 +1,26 @@
-        Public class calc
-            Function Add(a as integer, b as integer) as integer
-                return a + b
-            end Function
-            Function Subtract(a as integer, b as integer) as integer
-                return a - b
-            end Function
-            Function Multiply(a as integer, b as integer) as integer
-                return a * b
-            end Function
-        end class
-        Module Program
-            Sub Main()
-            dim c1 as new calc()
-            console.WriteLine(c1.Add(20, 10))
-            console.WriteLine(c1.Subtract(20, 10))
-            console.WriteLine(c1.Multiply(20, 10))
-            End Sub
-        End Module
+Public Class Student
+
+    Public name As String
+    Public age As Integer
+
+    Public Sub New(n As String, a As Integer)
+        name = n
+        age = a
+    End Sub
+
+    Public Sub DisplayDetails()
+        Console.WriteLine("Name: " & name)
+        Console.WriteLine("Age: " & age)
+    End Sub
+
+End Class
+
+Module Program
+    Sub Main()
+
+        Dim s1 As New Student("Aditya", 20)
+
+        s1.DisplayDetails()
+
+    End Sub
+End Module
