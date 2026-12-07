@@ -85,9 +85,36 @@
         end sub
     end class
 
+    public class Animal
+        public Overridable sub Sound()
+            console.WriteLine("Animal makes a sound")
+        end sub
+    end class
+
+    public class Dog
+        Inherits Animal
+        public overrides sub Sound()
+            console.WriteLine("Dog barks")
+        end sub
+    end class
+
+    public class Calculator
+        function Add(a as integer, b as integer) 
+            return a + b
+        end function
+        function Add(a as integer, b as integer, c as integer) 
+            return a + b + c
+        end function
+        function Add(a as Double, b as Double) 
+            return a + b
+        end function
+    end class
+
     Module Program
         Sub Main()
-            dim r1 as new Result("Aditya", 101, 85)
-            r1.DisplayResult()
+          dim c1 as new Calculator
+          console.WriteLine(c1.Add(10, 20))
+          console.WriteLine(c1.Add(20, 20, 20))
+          console.WriteLine(c1.Add(7.5, 8))
         End Sub
     End Module
