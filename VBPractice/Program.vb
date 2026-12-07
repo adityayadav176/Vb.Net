@@ -1,24 +1,19 @@
-        Public class Car
-        Public brand as string
-        Public model as string
-        public price as integer
-        sub DisplayDetails() 
-            console.writeLine("Brand: " & brand)
-            console.writeLine("Model: " & model)
-            console.writeLine("Price: " & price)
-        end sub    
+        Public class calc
+            Function Add(a as integer, b as integer) as integer
+                return a + b
+            end Function
+            Function Subtract(a as integer, b as integer) as integer
+                return a - b
+            end Function
+            Function Multiply(a as integer, b as integer) as integer
+                return a * b
+            end Function
         end class
         Module Program
             Sub Main()
-            dim c1 as new Car()
-                c1.brand = "Toyota"
-                c1.model = "Fortuner"
-                c1.price = 4000000
-            dim c2 as new Car()
-                c2.brand = "Tata"
-                c2.model = "Nexon"
-                c2.price = 1200000
-            c1.DisplayDetails()
-            c2.DisplayDetails()
+            dim c1 as new calc()
+            console.WriteLine(c1.Add(20, 10))
+            console.WriteLine(c1.Subtract(20, 10))
+            console.WriteLine(c1.Multiply(20, 10))
             End Sub
         End Module
